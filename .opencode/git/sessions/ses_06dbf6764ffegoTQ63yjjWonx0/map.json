@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "sessionId": "ses_06dbf6764ffegoTQ63yjjWonx0",
+  "repoId": "repo_5ab3f5e6-c078-4e0c-997a-60a99e983457",
+  "entries": [],
+  "tmpToCommit": {},
+  "tmpToBaseCommit": {},
+  "msgToCommit": {},
+  "msgToBaseCommit": {},
+  "continuation": {
+    "currentOwnerMsgId": "msg_f9242b4e1001DgxTA8G2v9jA3y",
+    "predecessorOwnerMsgId": null,
+    "continuationSequence": 1,
+    "lifecycleState": "watching",
+    "postFinalWatchEntries": []
+  }
+}

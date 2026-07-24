@@ -1,0 +1,47 @@
+{
+  "sessionId": "ses_06dbf6764ffegoTQ63yjjWonx0",
+  "exportedAt": 1784865282792,
+  "sessionData": {
+    "type": "sessionData",
+    "sessionId": "ses_06dbf6764ffegoTQ63yjjWonx0",
+    "title": "Initial commit for basic-arduino",
+    "messages": [
+      {
+        "role": "user",
+        "text": "echo \"# basic-arduino\" >> README.md\ngit init\ngit add README.md\ngit commit -m \"memulai project robotika\"\ngit branch -M main\ngit remote add origin https://github.com/smanda-maung-robotika/basic-arduino.git\ngit push -u origin main",
+        "id": "msg_f924285f0001S5KVTYxjo6Wdpy",
+        "messageIndex": 0
+      },
+      {
+        "role": "assistant",
+        "text": "Repository initialized, README committed, and pushed to `origin/main` successfully.",
+        "id": "msg_f9242b4e1001DgxTA8G2v9jA3y",
+        "messageIndex": 2,
+        "meta": {
+          "parentID": "msg_f924285f0001S5KVTYxjo6Wdpy",
+          "tokens": {
+            "total": 8936,
+            "input": 184,
+            "output": 17,
+            "reasoning": 31,
+            "cache": {
+              "read": 8704,
+              "write": 0
+            }
+          },
+          "cost": 0,
+          "timeCreated": 1784865273057,
+          "timeCompleted": 1784865275226
+        }
+      }
+    ],
+    "segments": [],
+    "meta": {
+      "timelineMessageIds": [
+        "msg_f924285f0001S5KVTYxjo6Wdpy",
+        "msg_f9242b4e1001DgxTA8G2v9jA3y"
+      ],
+      "segmentBackingMessageIds": []
+    }
+  }
+}
